@@ -1,0 +1,6 @@
+git status
+# Should show:
+#   src/
+#   README.md
+#   .gitignore
+#   (nothing else!)
